@@ -34,4 +34,10 @@ docker-compose run --rm app python src/generate.py --evaluate_all
 ```
 
 ## Evaluation
-See `results/comparison_report.md` for a complete perplexity and qualitative breakdown.
+Both models were trained on the TinyShakespeare dataset and evaluated based on perplexity and qualitative text generation. 
+
+**Key Findings:**
+* **LSTM:** Achieved a validation perplexity of **4.56**. It excelled at maintaining local phonetic structure and naturally closing punctuation.
+* **Transformer:** Achieved a validation perplexity of **7.97**. While it required more data to match the LSTM's low-level character accuracy, its self-attention mechanism quickly learned the high-level structural formatting of the script (e.g., character names followed by colons).
+
+For the complete quantitative and qualitative breakdown, including the effects of temperature sampling, please see `results/comparison_report.md`.
