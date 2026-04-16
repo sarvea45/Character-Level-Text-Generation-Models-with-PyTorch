@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    volumes:
+      - ./src:/app/src
+      - ./input:/app/input
+      - ./results:/app/results
+      - ./models:/app/models
+      - ./.env:/app/.env
+    environment:
+      - PYTHONUNBUFFERED=1

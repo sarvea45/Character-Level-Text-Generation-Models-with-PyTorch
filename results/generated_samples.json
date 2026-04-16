@@ -1,0 +1,30 @@
+{
+  "lstm": {
+    "temperature_0.5": [
+      "To be, or not to be, that is the question: I\ncanst thou so stands but the power of heaven.\n\nKING HENRY VI:\nAnd thou wilt stand the strength tha",
+      "O Romeo, Romeo! wherefore art thou Romeo? what news?\n\nJULIET:\nI have such a sentence than sweet sorrow and there.\n\nGLOUCESTER:\nFit is not your"
+    ],
+    "temperature_1.0": [
+      "To be, or not to be, that is the question: if mayor\nIn their all unwilling\nOurselvess post-sprumities light in repent, then began withal,\nWill ",
+      "O Romeo, Romeo! wherefore art thou Romeo? do\nIf I set its by better men, suir\nThan news but with dearly, will halt by thy;\nAnd, then had heave"
+    ],
+    "temperature_1.5": [
+      "To be, or not to be, that is the question: at Tence him our thurth,\nBoth brailly, a viant gool-rutie!\nBelike's facs! one nain whitness, how man",
+      "O Romeo, Romeo! wherefore art thou Romeo? His\nbequitaus dull, divine Kunter?\n\nDUKE OMA:\nThis untimely dutagostly, I'll hend encyeed\nTo?\n\nNurse"
+    ]
+  },
+  "transformer": {
+    "temperature_0.5": [
+      "To be, or not to be, that is the question: the sould\nThat I have we he beacouser than n sounder idrest.\n\nPAULINA:\nGe st y yod thanou you sealld",
+      "O Romeo, Romeo! wherefore art thou Romeo? I have hare t the doneple.\n\n\nCLARENCE:\nInge comentomend spak t tho hanowat wouls as this pere;\nAnge "
+    ],
+    "temperature_1.0": [
+      "To be, or not to be, that is the question: the had,\nBe hathing selip ongrok.\n\nCLARENCE:\nMyelf, gomene, wrefot sheat t dixests ing kn eendowis.\n",
+      "O Romeo, Romeo! wherefore art thou Romeo? eld brier cintall\n\nGod, grok, my dutrus, is itrely el'dis\nBy pighangses woroer pit thear.\nyous, Sh t"
+    ],
+    "temperature_1.5": [
+      "To be, or not to be, that is the question: wppawnce;\nty me Qut; begett'e tongo bult, nof, qutet lingr,' o.'Hengikcocin?\nPAULIf! w spandnsond, w",
+      "O Romeo, Romeo! wherefore art thou Romeo? th,\nt thathst'ser ha!\nbrm orablm; ildlike!I my cacorge implace quy, pioncl'toup gerkilinge.\n'sit I c"
+    ]
+  }
+}
